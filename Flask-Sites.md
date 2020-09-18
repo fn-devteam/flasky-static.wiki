@@ -1,6 +1,4 @@
-# Welcome
-
-Documentation page for the [Flask Sites](https://github.com/sergiomoraes/backstreetboys/projects/1) project.
+The documentation page for the [Flask Sites](https://github.com/sergiomoraes/backstreetboys/projects/1) project.
 
 ## Resources
 
