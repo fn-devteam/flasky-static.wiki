@@ -1,1 +1,1 @@
-[Project's Statuses](https://github.com/fn-devteam/flasky-static/projects) - [Repo README](https://github.com/fn-devteam/flasky-static)
+[Flasky-static README](https://github.com/fn-devteam/flasky-static)
