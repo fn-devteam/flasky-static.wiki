@@ -1,5 +1,3 @@
-# Resources
-
 Sites related to the Flask framework that provide general documentation and/or are related to Flask and Python.
 
 - [Frozen-Flask](https://pythonhosted.org/Frozen-Flask/)
